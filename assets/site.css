@@ -146,13 +146,15 @@ iframe{max-width:100%}
 
 /* footer */
 .site-footer{background:var(--dark);color:#d6d6d6;margin-top:0}
-.footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding-top:44px;padding-bottom:34px}
+.footer-grid{display:grid;grid-template-columns:1.1fr 1.3fr .7fr 1.2fr;gap:34px;padding-top:44px;padding-bottom:34px}
 .site-footer h2{color:#fff;font-size:1.12rem;margin:0 0 14px}
 .site-footer a{color:#fff}
 .site-footer a:hover{color:#ffb3b4}
 .flist{list-style:none;margin:0;padding:0}
 .flist li{padding:5px 0;border-bottom:1px solid #404040}
 .flist a{text-decoration:none}
+.fsocial a{display:inline-flex;align-items:center;gap:10px}
+.fsocial svg{width:18px;height:18px;fill:currentColor;flex:none}
 address{font-style:normal;line-height:1.8}
 .wa-link{display:inline-flex;align-items:center;gap:8px;margin-top:12px;text-decoration:none}
 .wa-link svg{width:24px;height:24px;fill:#4fd481}
