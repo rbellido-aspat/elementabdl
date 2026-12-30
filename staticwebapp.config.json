@@ -267,11 +267,6 @@
    "statusCode": 301
   },
   {
-   "route": "/servicios/fibra-de-carbono/85-aplicaciones-refuerzo",
-   "redirect": "/servicios/fibra-de-carbono/",
-   "statusCode": 301
-  },
-  {
    "route": "/servicios/pulido-de-pisos-de-hormigon",
    "redirect": "/servicios/",
    "statusCode": 301
